@@ -7,3 +7,6 @@
 [submodule "cookiecutter-typescript-oclif"]
 	path = cookiecutter-typescript-oclif
 	url = git@bitbucket.org:pryoninc/cookiecutter-typescript-oclif.git
+[submodule "cookiecutter-typescript-connector"]
+	path = cookiecutter-typescript-connector
+	url = git@bitbucket.org:pryoninc/cookiecutter-typescript-connector.git
