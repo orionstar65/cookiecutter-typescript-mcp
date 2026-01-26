@@ -10,3 +10,6 @@
 [submodule "cookiecutter-typescript-connector"]
 	path = cookiecutter-typescript-connector
 	url = git@bitbucket.org:pryoninc/cookiecutter-typescript-connector.git
+[submodule "cookiecutter-typescript-mcp"]
+	path = cookiecutter-typescript-mcp
+	url = ./cookiecutter-typescript-mcp
