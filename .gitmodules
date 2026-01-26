@@ -1,15 +1,15 @@
 [submodule "cookiecutter-typescript-express"]
-	path = cookiecutter-typescript-express
+	path = typescript/cookiecutter-typescript-express
 	url = git@bitbucket.org:pryoninc/cookiecutter-typescript-express.git
 [submodule "cookiecutter-typescript-package"]
-	path = cookiecutter-typescript-package
+	path = typescript/cookiecutter-typescript-package
 	url = git@bitbucket.org:pryoninc/cookiecutter-typescript-package.git
 [submodule "cookiecutter-typescript-oclif"]
-	path = cookiecutter-typescript-oclif
+	path = typescript/cookiecutter-typescript-oclif
 	url = git@bitbucket.org:pryoninc/cookiecutter-typescript-oclif.git
 [submodule "cookiecutter-typescript-connector"]
-	path = cookiecutter-typescript-connector
+	path = typescript/cookiecutter-typescript-connector
 	url = git@bitbucket.org:pryoninc/cookiecutter-typescript-connector.git
 [submodule "cookiecutter-typescript-mcp"]
-	path = cookiecutter-typescript-mcp
+	path = typescript/cookiecutter-typescript-mcp
 	url = ./cookiecutter-typescript-mcp
